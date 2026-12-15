@@ -17,11 +17,11 @@ I'm Rob, and FreedomCore is what I've been building over the past year: AI-assis
 
 ## Open data (CC BY 4.0)
 
-Atlas's listing register, cross-exchange ticker collision table, daily Quakes editions and security posture index are published openly under CC BY 4.0 so anyone can verify, cite or build on them:
+Start with the [listing register and field guide](https://atlas.freedomcore.io/datasets/atlas-symbol-coverage/). To check a download against the current release, compare its SHA-256 with the [public file manifest](https://atlas.freedomcore.io/datasets/atlas-authority-manifest.json). The ticker collision table, Quakes editions and security evidence are dated snapshots.
 
 - **GitHub:** [freedomcore-datasets](https://github.com/freedomcoreai-lang/freedomcore-datasets) · [atlas](https://github.com/freedomcoreai-lang/atlas)
 - **Hugging Face:** [freedomcoreai](https://huggingface.co/freedomcoreai) · [Symbol Coverage](https://huggingface.co/datasets/freedomcoreai/atlas-symbol-coverage) · [Global Ticker Collisions](https://huggingface.co/datasets/freedomcoreai/atlas-global-ticker-collisions) · [Atlas Symbol Explorer](https://huggingface.co/spaces/freedomcoreai/atlas-symbol-explorer)
-- **Kaggle:** [atlasfreedomcoreio](https://www.kaggle.com/atlasfreedomcoreio)
+- [Kaggle datasets](https://www.kaggle.com/atlasfreedomcoreio) · [Symbol Coverage](https://www.kaggle.com/datasets/atlasfreedomcoreio/atlas-symbol-coverage) · [Ticker Collisions](https://www.kaggle.com/datasets/atlasfreedomcoreio/atlas-global-ticker-collisions)
 - **On Atlas:** [Datasets](https://atlas.freedomcore.io/datasets/) · [Quakes](https://atlas.freedomcore.io/quakes/) · [Economic Calendar](https://atlas.freedomcore.io/economic-calendar/) · [Earnings Season](https://atlas.freedomcore.io/earnings-season/) · [Compare](https://atlas.freedomcore.io/research/compare/) · [Methodology](https://atlas.freedomcore.io/methodology/) · [Security](https://atlas.freedomcore.io/security/)
 
 ## Verification standards
